@@ -1,5 +1,6 @@
 # ha-saint-of-the-day
 
+<!-- ha-marketplace:exclude-start -->
 [![Marketplace](https://img.shields.io/badge/Marketplace-Custom-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![HACS Validation](https://github.com/juju35/ha-saint-of-the-day/actions/workflows/hacs.yml/badge.svg)](https://github.com/juju35/ha-saint-of-the-day/actions/workflows/hacs.yml)
 [![Validate](https://github.com/juju35/ha-saint-of-the-day/actions/workflows/validate.yml/badge.svg)](https://github.com/juju35/ha-saint-of-the-day/actions/workflows/validate.yml)
@@ -7,6 +8,7 @@
 [![Release](https://img.shields.io/github/v/release/juju35/ha-saint-of-the-day)](https://github.com/juju35/ha-saint-of-the-day/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/juju35/ha-saint-of-the-day/blob/main/LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/julienstep9)
+<!-- ha-marketplace:exclude-end -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-saint-of-the-day/main/custom_components/saint_of_the_day/brand/icon.png" alt="Saint of the day" width="120"></p>
 
@@ -31,6 +33,7 @@ Home Assistant integration for the **saint of the day**: the French name day (*f
 
 - Home Assistant 2024.12 or later
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Via the Marketplace (recommended)
@@ -55,6 +58,7 @@ If your dashboards are in YAML mode, the card is loaded on every page without go
 ### Manual
 
 Copy `custom_components/saint_of_the_day/` to `/config/custom_components/saint_of_the_day/`, then restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
