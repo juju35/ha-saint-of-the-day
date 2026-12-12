@@ -422,3 +422,9 @@ test('leaving the page stops watching the width, coming back watches it again', 
     delete context.cancelAnimationFrame;
   }
 });
+
+test('charter: no filled button, the feast tile has the 10 px tile radius', () => {
+  assert.match(source, /'\.body \.feast \{[^}]*border-radius: 10px;/);
+  // Only the mini card's detail button, frosted on the banner: no filled face in the card's own buttons.
+  assert.deepEqual([...source.matchAll(/<button class="([^"]*)"/g)].map((m) => m[1]), ['detail']);
+});

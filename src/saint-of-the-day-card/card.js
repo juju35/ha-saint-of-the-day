@@ -368,7 +368,7 @@ export class SaintCard extends HTMLElement {
       '.body { padding: 12px 12px 12px; }',
       '.body:empty { display: none; }',
       '.empty { padding: 0 4px; color: var(--secondary-text-color); }',
-      '.body .feast { cursor: pointer; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--primary-text-color) 5%, transparent); }',
+      '.body .feast { cursor: pointer; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--primary-text-color) 5%, transparent); }',
       '.feast:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }',
       '.label { font-size: 22px; font-weight: 500; line-height: 1.2; color: var(--primary-text-color); overflow-wrap: anywhere; }',
       `.wish { margin-top: 4px; font-size: 14px; color: color-mix(in srgb, ${SAINT_ACCENT} 60%, var(--primary-text-color)); overflow-wrap: anywhere; }`,
