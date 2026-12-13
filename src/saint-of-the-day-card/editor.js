@@ -136,5 +136,5 @@ if (!customElements.get('saint-of-the-day-mini-card')) {
   });
 }
 if (saintDefined) {
-  console.info(`%c SAINT-OF-THE-DAY-CARD %c v${SAINT_CARD_VERSION} `, 'color:#fff;background:#8e44ad;font-weight:700', 'color:#8e44ad;background:#fff');
+  console.info(`%c SAINT-OF-THE-DAY-CARD %c v${SAINT_CARD_VERSION} `, 'color:#fff;background:#9f6ff1;font-weight:700', 'color:#9f6ff1;background:#fff');
 }
