@@ -58,7 +58,7 @@ export function saintScene() {
   return (
     '<svg class="scene" viewBox="0 0 200 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">' +
     // Gothic arch of the window bay, two columns.
-    '<path class="arch" d="M86 80 V34 Q120 -6 154 34 V80 Z"/>' +
+    '<path class="arch" d="M86 80 V34 Q120 -6 154 34 V80 Z"/><path d="M89 80V35Q120 -1 151 35V80M93 80V37Q120 5 147 37V80" fill="none" stroke="#cfac65" opacity=".54"/><path d="M73 18v59m91 -59v59m25 -59v59" stroke="#fff" opacity=".38" stroke-width="1.6"/>' +
     [70, 161, 186].map((x) => `<rect class="col" x="${x}" y="14" width="9" height="66"/><rect class="cap" x="${x - 2}" y="12" width="13" height="4" rx="1"/>`).join('') +
     `<polygon class="ray r1" points="112,40 128,40 108,80 58,80" fill="${SAINT_GOLD}"/>` +
     '<polygon class="ray r2" points="116,42 124,42 96,80 76,80" fill="#ffffff"/>' +
