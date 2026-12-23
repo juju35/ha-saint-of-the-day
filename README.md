@@ -198,7 +198,7 @@ The card is written as ES modules in `src/saint-of-the-day-card/` (entry `index.
 
 1. Bump the version in `custom_components/saint_of_the_day/manifest.json` and `SAINT_CARD_VERSION` in the card (`src/saint-of-the-day-card/card-picker.js`)
 2. Add a `## <version>` section at the top of [CHANGELOG.md](https://github.com/juju35/ha-saint-of-the-day/blob/main/CHANGELOG.md)
-3. Push to `main`: the **Release** workflow creates the tag and the GitHub release with the changelog section as notes
+3. Merge to `main`, then run the **Release** workflow by hand (`gh workflow run release.yml`): it creates the tag and the GitHub release with the changelog section as notes
 
 ## Translations
 
