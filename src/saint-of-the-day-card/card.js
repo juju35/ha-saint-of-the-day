@@ -136,11 +136,22 @@ export class SaintCard extends HTMLElement {
     });
   }
 
+  // A pill on a line of its own leaves it for a moment to be measured: the card keeps the height it had before the
+  // drawing meanwhile, or a page scrolled to its end would move up.
+  _fitPill() {
+    const { style } = this;
+    if (style) style.minHeight = `${this._fitHeight || 0}px`;
+    this._measurePill();
+    if (!style) return;
+    style.minHeight = '';
+    this._fitHeight = this.offsetHeight;
+  }
+
   // The status pill stays right after the title only while the whole title and the pill's whole label fit on that
   // row; otherwise it takes a line of its own under the subtitle (.below), and when even then the text would leave the
   // banner or run into its floor strip, it keeps its dot alone (.pill-dot). Measured in the real fonts, so that every
   // language and title length gets its own answer.
-  _fitPill() {
+  _measurePill() {
     for (const t of this._root?.querySelectorAll?.('.banner .titles, .titlebar .titles') || []) {
       const row = t.querySelector(':scope > .trow');
       const pill = row?.querySelector(':scope > .pill');
