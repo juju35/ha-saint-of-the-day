@@ -42,6 +42,7 @@ export function saintEditorSchema(t) {
         { name: 'show_wish', selector: { boolean: {} } },
         { name: 'show_background', selector: { boolean: {} } },
         { name: 'illustration', selector: { boolean: {} } },
+        { name: 'animations', selector: { boolean: {} } },
       ],
     },
     {

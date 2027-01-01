@@ -20,6 +20,7 @@ export default {
     upcoming_days: 'Показываемые следующие дни',
     language: 'Язык',
     lang_auto: 'Автоматически',
+    animations: 'Анимации',
     illustration: 'Анимированная иллюстрация',
     illustration_theme: 'Тема иллюстрации',
     theme_auto: 'Автоматически (по теме)',
