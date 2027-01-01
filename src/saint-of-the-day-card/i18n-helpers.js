@@ -1,7 +1,7 @@
 import { SaintI18n } from "./i18n/saint-i18n.js";
 
 // Single source of the config defaults, shared by the card (setConfig) and the editor.
-export var SAINT_DEFAULTS = { show_title: true, show_wish: true, show_background: true, illustration: true, illustration_theme: 'auto', upcoming_days: 3 };
+export var SAINT_DEFAULTS = { show_title: true, show_wish: true, show_background: true, illustration: true, animations: true, illustration_theme: 'auto', upcoming_days: 3 };
 export var SAINT_MAX_UPCOMING = 7;
 
 // The whole width of an element's text in its own font, an ellipsised one included.

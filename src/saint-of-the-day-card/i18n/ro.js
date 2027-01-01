@@ -20,6 +20,7 @@ export default {
     upcoming_days: 'Zile următoare afișate',
     language: 'Limbă',
     lang_auto: 'Automat',
+    animations: 'Animații',
     illustration: 'Ilustrație animată',
     illustration_theme: 'Tema ilustrației',
     theme_auto: 'Automat (urmează tema)',

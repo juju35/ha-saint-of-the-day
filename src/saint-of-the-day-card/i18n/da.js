@@ -20,6 +20,7 @@ export default {
     upcoming_days: 'Viste kommende dage',
     language: 'Sprog',
     lang_auto: 'Automatisk',
+    animations: 'Animationer',
     illustration: 'Animeret illustration',
     illustration_theme: 'Illustrationens tema',
     theme_auto: 'Automatisk (følger temaet)',

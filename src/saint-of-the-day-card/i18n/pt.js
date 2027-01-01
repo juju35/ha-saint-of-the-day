@@ -20,6 +20,7 @@ export default {
     upcoming_days: 'Dias seguintes apresentados',
     language: 'Idioma',
     lang_auto: 'Automático',
+    animations: 'Animações',
     illustration: 'Ilustração animada',
     illustration_theme: 'Tema da ilustração',
     theme_auto: 'Automático (segue o tema)',

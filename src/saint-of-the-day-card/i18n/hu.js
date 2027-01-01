@@ -20,6 +20,7 @@ export default {
     upcoming_days: 'Megjelenített következő napok',
     language: 'Nyelv',
     lang_auto: 'Automatikus',
+    animations: 'Animációk',
     illustration: 'Animált illusztráció',
     illustration_theme: 'Az illusztráció témája',
     theme_auto: 'Automatikus (a témát követi)',

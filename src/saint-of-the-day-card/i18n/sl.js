@@ -20,6 +20,7 @@ export default {
     upcoming_days: 'Prikazani naslednji dnevi',
     language: 'Jezik',
     lang_auto: 'Samodejno',
+    animations: 'Animacije',
     illustration: 'Animirana ilustracija',
     illustration_theme: 'Tema ilustracije',
     theme_auto: 'Samodejno (sledi temi)',
